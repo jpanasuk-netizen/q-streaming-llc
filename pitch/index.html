@@ -1,0 +1,2007 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>BELIEVE IN ME. — Jeremy Panasuk | Q Streaming LLC Pitch Deck</title>
+<meta name="description" content="Interactive pitch deck for Jeremy Panasuk, Founder of Q Streaming LLC. 11 years as a Forward-Deployed Engineer. 20 years in enterprise data grids. Still got a full tank.">
+<link rel="canonical" href="https://qstreamingllc.com/pitch/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Q Streaming LLC">
+<meta property="og:url" content="https://qstreamingllc.com/pitch/">
+<meta property="og:title" content="BELIEVE IN ME. — Jeremy Panasuk | Q Streaming LLC Pitch Deck">
+<meta property="og:description" content="Interactive pitch deck and 47-second pitch video from Jeremy Panasuk, Founder of Q Streaming LLC. Implement your AI stack in 3 days; learn it in 21.">
+<meta property="og:image" content="https://qstreamingllc.com/pitch/poster-frame.jpg">
+<meta property="og:image:width" content="1920">
+<meta property="og:image:height" content="1080">
+<meta property="og:image:alt" content="Believe In Me pitch video poster frame">
+<meta property="og:video" content="https://qstreamingllc.com/pitch/believe-in-me-pitch.mp4">
+<meta property="og:video:type" content="video/mp4">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="BELIEVE IN ME. — Jeremy Panasuk | Q Streaming LLC Pitch Deck">
+<meta name="twitter:description" content="Interactive pitch deck and 47-second pitch video from Jeremy Panasuk, Founder of Q Streaming LLC.">
+<meta name="twitter:image" content="https://qstreamingllc.com/pitch/poster-frame.jpg">
+<meta name="twitter:site" content="@QStreamingLLC">
+<style>
+:root{
+  --navy:#020817;
+  --navy2:#061331;
+  --panel:#071a38;
+  --panel2:#0a224d;
+  --cobalt:#126dff;
+  --teal:#17e6d2;
+  --cyan:#9ff7ff;
+  --cyan2:#00cfff;
+  --mag:#ff3fd4;
+  --yellow:#ffe95a;
+  --text:#f2f9ff;
+  --muted:#b7d2ea;
+  --line:#1b4a85;
+  --top-h:52px;
+  --dock-h:66px;
+}
+*{box-sizing:border-box}
+html,body{
+  margin:0;
+  padding:0;
+  width:100%;
+  height:100%;
+  background:linear-gradient(180deg,var(--navy) 0%,var(--navy2) 52%,#12041f 100%);
+  color:var(--text);
+  font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
+  overflow:hidden;
+  -webkit-font-smoothing:antialiased;
+}
+/* CRT scanline texture matching qstreamingllc.com */
+body::after{
+  content:"";
+  position:fixed;
+  inset:0;
+  z-index:90;
+  pointer-events:none;
+  background:repeating-linear-gradient(0deg,rgba(0,0,0,.15) 0 1px,transparent 1px 4px);
+  opacity:.3;
+  mix-blend-mode:multiply;
+}
+
+/* Top VHS / Telemetry Bar */
+.topbar{
+  position:fixed;
+  top:0;
+  left:0;
+  right:0;
+  height:var(--top-h);
+  z-index:70;
+  background:rgba(2,8,23,.92);
+  backdrop-filter:blur(12px);
+  border-bottom:3px solid var(--teal);
+  box-shadow:0 4px 0 rgba(255,63,212,.5);
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  padding:0 clamp(14px,2.5vw,36px);
+  gap:12px;
+  font-family:"Courier New",ui-monospace,monospace;
+  font-weight:900;
+  text-transform:uppercase;
+  letter-spacing:.14em;
+  font-size:clamp(.7rem,.85vw,.88rem);
+}
+.topbar-left{display:flex;align-items:center;gap:14px;min-width:0}
+.q-badge{
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  width:30px;
+  height:30px;
+  background:var(--yellow);
+  color:#020817;
+  font-family:Impact,Haettenschweiler,"Arial Black",sans-serif;
+  font-size:1.15rem;
+  border:2px solid #020817;
+  box-shadow:3px 3px 0 var(--mag);
+  flex-shrink:0;
+  letter-spacing:0;
+}
+.topbar-brand{color:#fff;white-space:nowrap}
+.topbar-mid{
+  color:var(--cyan);
+  display:flex;
+  align-items:center;
+  gap:16px;
+  white-space:nowrap;
+}
+.rec-dot{color:var(--mag);animation:blink 1.1s steps(2) infinite}
+@keyframes blink{50%{opacity:0}}
+.topbar-right{display:flex;align-items:center;gap:12px;flex-shrink:0}
+.slide-counter{
+  color:var(--yellow);
+  background:rgba(18,109,255,.22);
+  border:2px solid var(--cyan2);
+  padding:4px 10px;
+  font-size:.82rem;
+}
+.fs-btn{
+  background:transparent;
+  color:var(--cyan);
+  border:2px solid var(--line);
+  padding:5px 10px;
+  font-family:"Courier New",monospace;
+  font-weight:900;
+  font-size:.75rem;
+  letter-spacing:.1em;
+  text-transform:uppercase;
+  cursor:pointer;
+  transition:.15s;
+}
+.fs-btn:hover{border-color:var(--yellow);color:var(--yellow)}
+.top-link{
+  color:var(--cyan);
+  border:2px solid var(--line);
+  padding:5px 10px;
+  text-decoration:none;
+  white-space:nowrap;
+  font-size:.75rem;
+  letter-spacing:.1em;
+  transition:.15s;
+}
+.top-link:hover{border-color:var(--yellow);color:var(--yellow)}
+.top-link.video{color:var(--yellow);border-color:var(--cyan2)}
+@media(max-width:680px){
+  .top-link{font-size:.62rem;padding:4px 6px;letter-spacing:.06em}
+  .topbar-right{gap:6px}
+  .topbar-brand{display:none}
+  .topbar{gap:8px;padding:0 10px}
+}
+
+/* Deck Stage */
+.deck{
+  position:fixed;
+  top:var(--top-h);
+  bottom:var(--dock-h);
+  left:0;
+  right:0;
+  overflow:hidden;
+}
+.slide{
+  position:absolute;
+  inset:0;
+  overflow-y:auto;
+  overflow-x:hidden;
+  opacity:0;
+  pointer-events:none;
+  transform:translateX(36px);
+  transition:opacity .35s ease,transform .35s cubic-bezier(.22,1,.36,1);
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  padding:clamp(18px,2.4vh,34px) clamp(16px,3.2vw,56px);
+}
+.slide.active{
+  opacity:1;
+  pointer-events:auto;
+  transform:translateX(0);
+  z-index:10;
+}
+.slide.prev-out{
+  transform:translateX(-36px);
+}
+.slide-inner{
+  width:min(100%,1780px);
+  margin:auto;
+  position:relative;
+  z-index:2;
+}
+
+/* Typography & Arcade Primitives */
+.kicker{
+  font-family:"Courier New",ui-monospace,monospace;
+  color:var(--teal);
+  letter-spacing:.24em;
+  font-weight:900;
+  text-transform:uppercase;
+  font-size:clamp(.72rem,.85vw,.92rem);
+  margin-bottom:8px;
+}
+.kicker.yellow{color:var(--yellow)}
+.kicker.mag{color:var(--mag)}
+h1.hero-title{
+  font-family:Impact,Haettenschweiler,"Arial Black",sans-serif;
+  font-size:clamp(3.2rem,7.2vw,8.4rem);
+  line-height:.84;
+  margin:6px 0 14px;
+  letter-spacing:.01em;
+  text-transform:uppercase;
+  background:linear-gradient(180deg,#fff 6%,#9ff7ff 28%,#126dff 54%,#ff3fd4 78%,#ffe95a 100%);
+  -webkit-background-clip:text;
+  background-clip:text;
+  color:transparent;
+  filter:drop-shadow(5px 5px 0 rgba(0,0,0,.8));
+}
+h2.slide-title{
+  font-family:Impact,Haettenschweiler,"Arial Black",sans-serif;
+  font-size:clamp(2.1rem,4.2vw,4.8rem);
+  line-height:.88;
+  margin:0 0 10px;
+  text-transform:uppercase;
+  color:#fff;
+  text-shadow:4px 4px 0 rgba(255,63,212,.6);
+  letter-spacing:.01em;
+}
+.lede{
+  font-size:clamp(1.02rem,1.35vw,1.45rem);
+  line-height:1.42;
+  color:#e8f6ff;
+  margin:0 0 14px;
+  max-width:960px;
+}
+.sub{
+  font-size:clamp(.9rem,1.02vw,1.08rem);
+  line-height:1.5;
+  color:var(--muted);
+  margin:0;
+}
+.btn{
+  display:inline-flex;
+  align-items:center;
+  gap:8px;
+  padding:12px 20px;
+  background:var(--teal);
+  color:#020817;
+  text-decoration:none;
+  font-weight:900;
+  font-size:clamp(.82rem,.9vw,.96rem);
+  border:3px solid #020817;
+  box-shadow:6px 6px 0 var(--mag);
+  text-transform:uppercase;
+  letter-spacing:.06em;
+  cursor:pointer;
+  transition:.14s;
+  font-family:inherit;
+}
+.btn:hover{transform:translate(2px,2px);box-shadow:4px 4px 0 var(--mag)}
+.btn.yellow{background:var(--yellow);box-shadow:6px 6px 0 var(--mag)}
+.btn.alt{background:#fff;box-shadow:6px 6px 0 var(--cyan2)}
+.btn.ghost{
+  background:rgba(7,26,56,.9);
+  color:var(--cyan);
+  border-color:var(--cyan2);
+  box-shadow:5px 5px 0 rgba(0,207,255,.35);
+}
+.btn.ghost:hover{color:var(--yellow);border-color:var(--yellow)}
+
+/* Arcade Cabinet Card */
+.cab{
+  background:linear-gradient(180deg,var(--panel2),#030a1e);
+  border:3px solid var(--line);
+  box-shadow:7px 7px 0 rgba(0,207,255,.28);
+  display:flex;
+  flex-direction:column;
+  transition:.16s;
+}
+.cab:hover{border-color:var(--teal);box-shadow:8px 8px 0 rgba(255,63,212,.5)}
+.cab.cyan{border-color:var(--cyan2);box-shadow:8px 8px 0 rgba(255,63,212,.55)}
+.cab.teal{border-color:var(--teal);box-shadow:8px 8px 0 rgba(23,230,210,.35)}
+.cab.mag{border-color:var(--mag);box-shadow:8px 8px 0 rgba(0,207,255,.45)}
+.cab.yellow{border-color:var(--yellow);box-shadow:8px 8px 0 rgba(255,63,212,.55)}
+.cab-top{
+  padding:7px 12px;
+  font-family:"Courier New",ui-monospace,monospace;
+  font-weight:900;
+  letter-spacing:.14em;
+  font-size:.74rem;
+  text-transform:uppercase;
+  color:#020817;
+  background:linear-gradient(90deg,var(--teal),var(--cyan2));
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  gap:8px;
+}
+.cab-top.mag{background:linear-gradient(90deg,var(--mag),var(--yellow))}
+.cab-top.yellow{background:linear-gradient(90deg,var(--yellow),var(--teal))}
+.cab-top.cobalt{background:linear-gradient(90deg,var(--cobalt),var(--cyan));color:#fff}
+.cab-body{padding:14px 16px;flex:1;display:flex;flex-direction:column;gap:8px}
+.cab-body h3{margin:0;font-size:clamp(.98rem,1.15vw,1.22rem);line-height:1.15;color:#fff}
+.cab-body p{margin:0;color:var(--muted);font-size:clamp(.82rem,.9vw,.95rem);line-height:1.45}
+.stat-num{
+  font-family:Impact,Haettenschweiler,"Arial Black",sans-serif;
+  font-size:clamp(1.7rem,2.6vw,2.7rem);
+  line-height:1;
+  color:var(--yellow);
+  text-shadow:3px 3px 0 rgba(255,63,212,.55);
+  letter-spacing:.02em;
+}
+.stat-num.cyan{color:var(--cyan)}
+.stat-num.teal{color:var(--teal)}
+.stat-num.mag{color:var(--mag);text-shadow:3px 3px 0 rgba(0,0,0,.7)}
+
+/* Perspective synthwave grid strip */
+.sunset-wrap{overflow:hidden;width:100%;margin-top:18px;pointer-events:none}
+.sunset{
+  height:76px;
+  margin-top:0;
+  background:
+    linear-gradient(180deg,transparent,rgba(255,63,212,.16)),
+    repeating-linear-gradient(90deg,rgba(23,230,210,.34) 0 2px,transparent 2px 64px),
+    repeating-linear-gradient(0deg,rgba(23,230,210,.34) 0 2px,transparent 2px 22px);
+  transform:perspective(420px) rotateX(58deg);
+  transform-origin:top;
+  border-top:3px solid var(--mag);
+  pointer-events:none;
+}
+
+/* SLIDE 1: HERO */
+.hero-grid{
+  display:grid;
+  grid-template-columns:1.18fr .82fr;
+  gap:clamp(20px,3.2vw,48px);
+  align-items:center;
+}
+.hook-banner{
+  display:inline-block;
+  margin:6px 0 18px;
+  padding:10px 16px;
+  background:linear-gradient(90deg,rgba(255,233,90,.16),rgba(23,230,210,.14));
+  border:2px solid var(--yellow);
+  box-shadow:5px 5px 0 rgba(255,63,212,.55);
+  font-family:"Courier New",monospace;
+  font-weight:900;
+  font-size:clamp(.88rem,1.08vw,1.15rem);
+  color:var(--yellow);
+  letter-spacing:.04em;
+}
+.cta-row{display:flex;gap:14px;flex-wrap:wrap;margin-top:6px}
+.hero-stats{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:12px;
+}
+.hero-stat-box{
+  background:rgba(2,8,23,.82);
+  border:2px solid var(--line);
+  padding:12px;
+}
+.hero-stat-box span{
+  display:block;
+  margin-top:4px;
+  font-size:.78rem;
+  color:var(--muted);
+  font-family:"Courier New",monospace;
+  font-weight:700;
+  text-transform:uppercase;
+  letter-spacing:.08em;
+}
+.coin-line{
+  margin-top:10px;
+  text-align:center;
+  font-family:"Courier New",monospace;
+  font-weight:900;
+  color:var(--yellow);
+  letter-spacing:.18em;
+  font-size:.78rem;
+}
+
+/* SLIDE 2: VIDEO REEL */
+.video-layout{
+  display:grid;
+  grid-template-columns:1.38fr .62fr;
+  gap:22px;
+  align-items:stretch;
+}
+.video-bezel{
+  background:linear-gradient(180deg,#0b2a5b,#030b1f);
+  border:4px solid var(--cyan2);
+  box-shadow:10px 10px 0 rgba(255,63,212,.65),0 24px 60px rgba(0,207,255,.22);
+  display:flex;
+  flex-direction:column;
+}
+.video-stage{
+  position:relative;
+  background:#000;
+  aspect-ratio:16/9;
+  width:100%;
+  overflow:hidden;
+}
+.video-stage video{
+  width:100%;
+  height:100%;
+  display:block;
+  object-fit:contain;
+  background:#020817;
+}
+.play-overlay{
+  position:absolute;
+  inset:0;
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  justify-content:center;
+  gap:12px;
+  background:radial-gradient(circle,rgba(2,8,23,.45),rgba(2,8,23,.78));
+  cursor:pointer;
+  transition:.2s;
+}
+.play-overlay.hidden{opacity:0;pointer-events:none}
+.play-big{
+  padding:16px 28px;
+  background:var(--yellow);
+  color:#020817;
+  font-family:Impact,Haettenschweiler,"Arial Black",sans-serif;
+  font-size:clamp(1.2rem,2vw,1.9rem);
+  letter-spacing:.08em;
+  border:4px solid #020817;
+  box-shadow:8px 8px 0 var(--mag);
+  text-transform:uppercase;
+}
+.play-overlay span{
+  font-family:"Courier New",monospace;
+  font-weight:900;
+  color:var(--cyan);
+  letter-spacing:.18em;
+  font-size:.8rem;
+  text-transform:uppercase;
+}
+.chapter-list{display:flex;flex-direction:column;gap:8px}
+.chap-btn{
+  text-align:left;
+  background:rgba(2,8,23,.82);
+  border:2px solid var(--line);
+  color:var(--text);
+  padding:10px 12px;
+  cursor:pointer;
+  transition:.14s;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  gap:10px;
+  font-family:inherit;
+}
+.chap-btn:hover,.chap-btn.active{
+  border-color:var(--teal);
+  background:rgba(23,230,210,.12);
+  box-shadow:4px 4px 0 rgba(255,63,212,.5);
+}
+.chap-btn b{color:var(--yellow);font-family:"Courier New",monospace;font-size:.82rem;white-space:nowrap}
+.chap-btn small{display:block;color:var(--muted);font-size:.78rem;margin-top:2px}
+.video-status{
+  margin-top:auto;
+  padding:9px 12px;
+  background:rgba(18,109,255,.16);
+  border:1px solid var(--line);
+  font-family:"Courier New",monospace;
+  font-size:.74rem;
+  color:var(--cyan);
+  line-height:1.4;
+}
+
+/* SLIDE 3: FDE RECEIPTS */
+.strip-4{
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+  gap:12px;
+  margin-bottom:14px;
+}
+.strip-cell{
+  background:rgba(7,26,56,.92);
+  border:2px solid var(--teal);
+  box-shadow:5px 5px 0 rgba(255,63,212,.45);
+  padding:10px 14px;
+  display:flex;
+  align-items:baseline;
+  gap:10px;
+}
+.strip-cell .lbl{
+  font-family:"Courier New",monospace;
+  font-size:.76rem;
+  font-weight:900;
+  color:var(--text);
+  text-transform:uppercase;
+  letter-spacing:.06em;
+  line-height:1.25;
+}
+.receipts-grid{
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+  gap:12px;
+}
+.quote-strip{
+  margin-top:14px;
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:12px;
+}
+.qbox{
+  background:rgba(2,8,23,.88);
+  border-left:4px solid var(--yellow);
+  border-top:1px solid var(--line);
+  border-right:1px solid var(--line);
+  border-bottom:1px solid var(--line);
+  padding:10px 14px;
+  font-size:.86rem;
+  color:#e8f6ff;
+  font-style:italic;
+  line-height:1.38;
+}
+.qbox.q2{border-left-color:var(--teal)}
+.qbox cite{
+  display:block;
+  margin-top:4px;
+  font-style:normal;
+  font-family:"Courier New",monospace;
+  font-weight:900;
+  font-size:.72rem;
+  color:var(--cyan);
+  letter-spacing:.1em;
+  text-transform:uppercase;
+}
+
+/* SLIDE 4: INTERACTIVE MAP */
+.map-filters{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px}
+.filter-btn{
+  padding:7px 13px;
+  background:rgba(7,26,56,.9);
+  color:var(--cyan);
+  border:2px solid var(--line);
+  font-family:"Courier New",monospace;
+  font-weight:900;
+  font-size:.76rem;
+  letter-spacing:.1em;
+  text-transform:uppercase;
+  cursor:pointer;
+  transition:.14s;
+}
+.filter-btn:hover,.filter-btn.active{
+  background:var(--teal);
+  color:#020817;
+  border-color:#020817;
+  box-shadow:4px 4px 0 var(--mag);
+}
+.map-layout{
+  display:grid;
+  grid-template-columns:1.25fr .75fr;
+  gap:18px;
+  align-items:stretch;
+}
+.radar-box{
+  background:
+    radial-gradient(circle at 38% 45%,rgba(18,109,255,.22),transparent 55%),
+    repeating-linear-gradient(90deg,rgba(23,230,210,.09) 0 1px,transparent 1px 44px),
+    repeating-linear-gradient(0deg,rgba(23,230,210,.09) 0 1px,transparent 1px 44px),
+    #030b1e;
+  border:3px solid var(--cyan2);
+  box-shadow:8px 8px 0 rgba(0,207,255,.32);
+  padding:14px;
+  display:flex;
+  flex-direction:column;
+  gap:12px;
+}
+.radar-svg-wrap{
+  position:relative;
+  width:100%;
+  aspect-ratio:16/7.6;
+  min-height:210px;
+  border:2px solid var(--line);
+  background:rgba(2,8,23,.65);
+  overflow:hidden;
+}
+.pin-btn{
+  position:absolute;
+  transform:translate(-50%,-50%);
+  background:#020817;
+  color:#fff;
+  border:2px solid var(--teal);
+  padding:3px 7px;
+  font-family:"Courier New",monospace;
+  font-weight:900;
+  font-size:.64rem;
+  letter-spacing:.05em;
+  text-transform:uppercase;
+  cursor:pointer;
+  white-space:nowrap;
+  box-shadow:3px 3px 0 rgba(0,0,0,.85);
+  transition:.14s;
+  z-index:3;
+}
+.pin-btn.base{border-color:var(--yellow);color:var(--yellow)}
+.pin-btn.global{border-color:var(--mag);color:#ffb8f0}
+.pin-btn:hover,.pin-btn.active{
+  background:var(--yellow);
+  color:#020817;
+  border-color:#020817;
+  box-shadow:4px 4px 0 var(--mag);
+  z-index:10;
+  transform:translate(-50%,-50%) scale(1.07);
+}
+.pin-btn.dim{opacity:.22;pointer-events:none}
+.chip-tray{
+  display:flex;
+  flex-wrap:wrap;
+  gap:5px;
+  max-height:150px;
+  overflow-y:auto;
+  padding-right:4px;
+}
+.chip-tray::-webkit-scrollbar{width:6px}
+.chip-tray::-webkit-scrollbar-track{background:rgba(2,8,23,.6)}
+.chip-tray::-webkit-scrollbar-thumb{background:var(--line);border-radius:2px}
+.stop-chip{
+  padding:4px 8px;
+  background:rgba(7,26,56,.92);
+  border:2px solid var(--line);
+  color:var(--text);
+  font-family:"Courier New",monospace;
+  font-weight:800;
+  font-size:.67rem;
+  cursor:pointer;
+  transition:.12s;
+}
+.stop-chip.base{border-left:4px solid var(--yellow)}
+.stop-chip.client{border-left:4px solid var(--teal)}
+.stop-chip.global{border-left:4px solid var(--mag)}
+.stop-chip:hover,.stop-chip.active{
+  border-color:var(--cyan);
+  background:rgba(18,109,255,.35);
+  color:var(--yellow);
+}
+.stop-chip.hidden{display:none}
+.inspector-badge{
+  display:inline-block;
+  padding:4px 9px;
+  font-family:"Courier New",monospace;
+  font-weight:900;
+  font-size:.72rem;
+  letter-spacing:.12em;
+  text-transform:uppercase;
+  color:#020817;
+  background:var(--yellow);
+  align-self:flex-start;
+}
+.inspector-badge.client{background:var(--teal)}
+.inspector-badge.global{background:var(--mag);color:#fff}
+.inspector-list{
+  margin:6px 0 0;
+  padding-left:18px;
+  color:var(--muted);
+  font-size:.88rem;
+  line-height:1.48;
+}
+.inspector-list li{margin-bottom:5px}
+.legend-row{
+  display:flex;
+  gap:14px;
+  flex-wrap:wrap;
+  font-family:"Courier New",monospace;
+  font-size:.7rem;
+  color:var(--muted);
+  text-transform:uppercase;
+  letter-spacing:.08em;
+}
+.legend-row i{
+  display:inline-block;
+  width:10px;
+  height:10px;
+  margin-right:5px;
+  vertical-align:middle;
+}
+
+/* SLIDE 5: NEW AUBURN, WI — NORTHWOODS LAB */
+.nw-banner{
+  background:linear-gradient(90deg,rgba(23,230,210,.20),rgba(18,109,255,.28),rgba(255,233,90,.16));
+  border:3px solid var(--teal);
+  box-shadow:7px 7px 0 rgba(255,233,90,.55);
+  padding:13px 18px;
+  margin-bottom:16px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  gap:16px;
+  flex-wrap:wrap;
+}
+.nw-banner p{margin:0;color:#fff;font-size:clamp(.92rem,1.06vw,1.1rem);line-height:1.42;max-width:1180px}
+.nw-banner b{color:var(--yellow)}
+.grid-3{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:14px;
+}
+
+/* SLIDE 6: WHAT'S LEFT IN THE TANK */
+.rpm-bar{
+  height:12px;
+  background:#020817;
+  border:2px solid var(--cyan2);
+  margin:8px 0 14px;
+  overflow:hidden;
+}
+.rpm-fill{
+  width:96%;
+  height:100%;
+  background:linear-gradient(90deg,var(--teal) 0%,var(--cobalt) 45%,var(--mag) 78%,var(--yellow) 100%);
+}
+
+/* SLIDE 7: HEAVYWEIGHT COMPARISON */
+.vs-controls{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:14px}
+.vs-grid{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:18px;
+}
+.vs-col{transition:opacity .22s,transform .22s}
+.vs-col.dimmed{opacity:.32;transform:scale(.985)}
+.vs-row{
+  display:grid;
+  grid-template-columns:125px 1fr;
+  gap:10px;
+  padding:9px 0;
+  border-bottom:1px solid rgba(27,74,133,.65);
+  font-size:clamp(.83rem,.92vw,.96rem);
+  line-height:1.4;
+}
+.vs-row:last-child{border-bottom:none}
+.vs-row strong{
+  font-family:"Courier New",monospace;
+  font-size:.76rem;
+  text-transform:uppercase;
+  letter-spacing:.08em;
+  color:var(--cyan);
+}
+.vs-col.light .vs-row strong{color:#ff9ee8}
+
+/* SLIDE 8: NOBEL TRAJECTORY */
+.nobel-top{
+  display:grid;
+  grid-template-columns:1fr 1.08fr;
+  gap:14px;
+  margin-bottom:14px;
+  align-items:stretch;
+}
+.nobel-quote{
+  background:linear-gradient(110deg,rgba(18,109,255,.28),rgba(255,63,212,.16),rgba(23,230,210,.16));
+  border:3px solid var(--yellow);
+  box-shadow:7px 7px 0 rgba(255,63,212,.55);
+  padding:14px 18px;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+}
+.nobel-quote p{
+  margin:0;
+  font-size:clamp(.92rem,1.12vw,1.14rem);
+  line-height:1.42;
+  color:#fff;
+  font-weight:600;
+}
+.nobel-quote b{color:var(--yellow)}
+.nobel-qa{
+  background:linear-gradient(135deg,#091938 0%,#140729 100%);
+  border:3px solid var(--mag);
+  box-shadow:7px 7px 0 rgba(23,230,210,.45);
+  padding:14px 18px;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  gap:6px;
+}
+.nobel-qa .qa-tag{
+  font-family:"Courier New",ui-monospace,monospace;
+  font-size:.7rem;
+  font-weight:900;
+  letter-spacing:.18em;
+  text-transform:uppercase;
+  color:var(--teal);
+}
+.nobel-qa .qa-lead{
+  margin:0;
+  font-family:Impact,Haettenschweiler,"Arial Black",sans-serif;
+  font-size:clamp(1.08rem,1.42vw,1.45rem);
+  letter-spacing:.02em;
+  color:var(--yellow);
+  line-height:1.12;
+  text-transform:uppercase;
+}
+.nobel-qa .qa-body{
+  margin:0;
+  font-size:clamp(.84rem,.96vw,.98rem);
+  line-height:1.42;
+  color:#e8f6ff;
+  font-style:italic;
+}
+.trajectory-rail{
+  margin-top:14px;
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:12px;
+}
+.traj-step{
+  background:rgba(2,8,23,.88);
+  border:2px solid var(--teal);
+  padding:12px 14px;
+  position:relative;
+}
+.traj-step .step-n{
+  font-family:"Courier New",monospace;
+  font-weight:900;
+  font-size:.72rem;
+  color:var(--yellow);
+  letter-spacing:.14em;
+  text-transform:uppercase;
+}
+.traj-step h4{
+  margin:4px 0 3px;
+  font-family:Impact,Haettenschweiler,"Arial Black",sans-serif;
+  font-size:1.25rem;
+  letter-spacing:.03em;
+  text-transform:uppercase;
+  color:#fff;
+}
+.traj-step p{margin:0;font-size:.82rem;color:var(--muted);line-height:1.35}
+
+/* SLIDE 9: BET ON ME */
+.close-box{
+  border:4px solid var(--teal);
+  box-shadow:12px 12px 0 var(--mag);
+  background:linear-gradient(120deg,#072859 0%,#061331 55%,#1d0530 100%);
+  padding:clamp(22px,3.2vw,44px);
+  display:grid;
+  grid-template-columns:1.15fr .85fr;
+  gap:28px;
+  align-items:center;
+}
+.contact-grid{
+  display:grid;
+  gap:10px;
+}
+.contact-item{
+  background:rgba(2,8,23,.86);
+  border:2px solid var(--line);
+  padding:11px 14px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  gap:12px;
+  font-family:"Courier New",monospace;
+  font-weight:900;
+  font-size:.88rem;
+}
+.contact-item span{color:var(--muted);font-size:.74rem;letter-spacing:.12em;text-transform:uppercase}
+.contact-item a{color:var(--yellow);text-decoration:none;word-break:break-all}
+.contact-item a:hover{color:var(--teal)}
+
+/* Bottom Navigation Dock */
+.dock{
+  position:fixed;
+  bottom:0;
+  left:0;
+  right:0;
+  height:var(--dock-h);
+  z-index:70;
+  background:rgba(2,8,23,.95);
+  backdrop-filter:blur(12px);
+  border-top:3px solid var(--mag);
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  padding:0 clamp(12px,2.5vw,36px);
+  gap:14px;
+}
+.nav-btn{
+  padding:9px 16px;
+  background:var(--panel);
+  color:var(--cyan);
+  border:2px solid var(--cyan2);
+  box-shadow:4px 4px 0 rgba(255,63,212,.55);
+  font-family:"Courier New",monospace;
+  font-weight:900;
+  font-size:.82rem;
+  letter-spacing:.1em;
+  text-transform:uppercase;
+  cursor:pointer;
+  transition:.14s;
+  white-space:nowrap;
+}
+.nav-btn:hover:not(:disabled){background:var(--teal);color:#020817;border-color:#020817}
+.nav-btn:disabled{opacity:.35;cursor:not-allowed;box-shadow:none}
+.dots{
+  display:flex;
+  align-items:center;
+  gap:8px;
+  flex:1;
+  justify-content:center;
+  max-width:760px;
+}
+.dot{
+  height:12px;
+  flex:1;
+  max-width:58px;
+  min-width:14px;
+  background:rgba(27,74,133,.7);
+  border:2px solid var(--line);
+  cursor:pointer;
+  transition:.16s;
+  position:relative;
+  padding:0;
+}
+.dot:hover{border-color:var(--cyan)}
+.dot.active{
+  background:var(--yellow);
+  border-color:#020817;
+  box-shadow:3px 3px 0 var(--mag);
+  transform:translateY(-2px);
+}
+.kbd-hint{
+  font-family:"Courier New",monospace;
+  font-size:.72rem;
+  color:var(--muted);
+  letter-spacing:.08em;
+  white-space:nowrap;
+}
+
+/* Ultrawide enhancement */
+@media(min-width:2400px){
+  .slide-inner{width:min(92%,2150px)}
+  body{font-size:18px}
+}
+
+/* Tablet / Narrow Desktop */
+@media(max-width:1180px){
+  .hero-grid,.video-layout,.map-layout,.close-box,.nobel-top{grid-template-columns:1fr}
+  .receipts-grid,.strip-4,.trajectory-rail{grid-template-columns:repeat(2,1fr)}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .kbd-hint,.topbar-mid{display:none}
+}
+
+/* Mobile (390px) */
+@media(max-width:680px){
+  :root{--top-h:48px;--dock-h:58px}
+  .slide{justify-content:flex-start;padding:16px 14px 24px}
+  .slide-inner{margin:0 auto;width:100%}
+  .hero-grid,.video-layout,.map-layout,.close-box,.vs-grid,.quote-strip,.nobel-top,
+  .receipts-grid,.strip-4,.grid-3,.trajectory-rail,.hero-stats{
+    grid-template-columns:minmax(0,1fr);
+  }
+  h1.hero-title{font-size:clamp(2.5rem,13vw,3.8rem)}
+  h2.slide-title{font-size:clamp(1.75rem,8.5vw,2.5rem)}
+  .topbar-brand{font-size:.7rem;letter-spacing:.08em}
+  .fs-btn{display:none}
+  .sunset-wrap{margin-top:12px}.sunset{height:44px}
+  .radar-svg-wrap{aspect-ratio:16/11.5;min-height:205px}
+  .pin-btn{font-size:.49rem;padding:2px 4px;letter-spacing:.02em;border-width:1.5px}
+  .chip-tray{max-height:132px}
+  .vs-row{grid-template-columns:1fr;gap:3px}
+  .contact-item{flex-direction:column;align-items:flex-start;gap:4px}
+  .nav-btn{padding:8px 11px;font-size:.74rem}
+  .dots{gap:5px}
+  .dot{min-width:10px;height:10px}
+}
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar-left">
+    <div class="q-badge" aria-hidden="true">Q</div>
+    <span class="topbar-brand">Q STREAMING LLC</span>
+  </div>
+  <div class="topbar-mid">
+    <span>▶ PITCH DECK // BELIEVE IN ME</span>
+    <span>NEW AUBURN, WI</span>
+    <span class="rec-dot">● REC</span>
+  </div>
+  <div class="topbar-right">
+    <button class="top-link video" type="button" data-goto="1" title="Watch the 47s pitch video" style="background:transparent;font-family:inherit;font-weight:900;text-transform:uppercase;cursor:pointer">▶ 47s Video</button>
+    <a class="top-link" href="https://qstreamingllc.com/" title="Back to qstreamingllc.com">⌂ Home</a>
+    <span class="slide-counter" id="slideCounter">01 / 09</span>
+    <button class="fs-btn" id="fsBtn" type="button" title="Toggle Fullscreen (F)">[ F ] FULL</button>
+  </div>
+</header>
+
+<main class="deck" id="deck" aria-live="polite">
+
+  <!-- SLIDE 01: BELIEVE IN ME -->
+  <section class="slide active" data-title="Believe In Me">
+    <div class="slide-inner">
+      <div class="hero-grid">
+        <div>
+          <div class="kicker yellow">INSERT COIN • PLAYER 1 READY <span class="rec-dot">▮</span></div>
+          <h1 class="hero-title">BELIEVE<br>IN ME.</h1>
+          <p class="lede"><strong>Jeremy Panasuk</strong> · Founder, <strong>Q Streaming LLC</strong>.<br>11 Years as a Forward-Deployed Engineer. 20 Years in Enterprise Data Grids. Still Got a Full Tank.</p>
+          <div class="hook-banner">▶ "Implement your AI stack in 3 days; learn it in 21."</div>
+          <p class="sub">Battle-tested on Fortune-100 outages from Milwaukee to Barcelona — now building sovereign, local-first AI infrastructure from a Wisconsin lab and ready for the global stage.</p>
+          <div class="cta-row">
+            <button class="btn yellow" type="button" data-goto="1">▶ Watch the Pitch Reel</button>
+            <button class="btn" type="button" data-goto="2">Inspect the Receipts →</button>
+            <button class="btn ghost" type="button" data-goto="3">Explore Verified Map</button>
+          </div>
+        </div>
+        <div class="cab cyan">
+          <div class="cab-top mag"><span>★ PLAYER 1 RECEIPT CABINET ★</span><span>VERIFIED</span></div>
+          <div class="cab-body">
+            <div class="hero-stats">
+              <div class="hero-stat-box">
+                <div class="stat-num">19 / 20</div>
+                <span>Crisis Accounts Recovered</span>
+              </div>
+              <div class="hero-stat-box">
+                <div class="stat-num cyan">~27×</div>
+                <span>Local AI Decode Uplift</span>
+              </div>
+              <div class="hero-stat-box">
+                <div class="stat-num teal">242</div>
+                <span>Dated Shipped Logs</span>
+              </div>
+              <div class="hero-stat-box">
+                <div class="stat-num mag">$10M+</div>
+                <span>Enterprise Sales Influenced</span>
+              </div>
+            </div>
+            <div class="coin-line">NEW AUBURN, WI • 1 COIN = FULL STACK</div>
+          </div>
+        </div>
+      </div>
+      <div class="sunset-wrap" aria-hidden="true"><div class="sunset"></div></div>
+    </div>
+  </section>
+
+  <!-- SLIDE 02: WATCH THE REEL -->
+  <section class="slide" data-title="Watch The Reel">
+    <div class="slide-inner">
+      <div class="kicker">CHANNEL 02 • COMMAND SCREEN</div>
+      <h2 class="slide-title">WATCH THE REEL.</h2>
+      <div class="video-layout">
+        <div class="video-bezel">
+          <div class="cab-top"><span>★ BELIEVE-IN-ME-PITCH.MP4 ★</span><span>SP 16:9 HD</span></div>
+          <div class="video-stage">
+            <video id="pitchVideo" controls playsinline preload="metadata" poster="./poster-frame.jpg">
+              <source src="./believe-in-me-pitch.mp4" type="video/mp4">
+              Your browser does not support embedded HTML5 video.
+            </video>
+            <div class="play-overlay" id="playOverlay" role="button" tabindex="0" aria-label="Play Believe In Me pitch video">
+              <div class="play-big">▶ PRESS PLAY</div>
+              <span>Click to launch pitch reel inside deck</span>
+            </div>
+          </div>
+        </div>
+        <div class="cab teal">
+          <div class="cab-top yellow"><span>CHAPTER JUMP</span><span>DIRECT SEEK</span></div>
+          <div class="cab-body">
+            <div class="chapter-list">
+              <button class="chap-btn active" type="button" data-seek="0">
+                <div><strong>01 · The Hook</strong><small>3-day AI stack · 21-day mastery</small></div><b>0:00</b>
+              </button>
+              <button class="chap-btn" type="button" data-seek="15">
+                <div><strong>02 · Seen It All → Northwoods</strong><small>Fortune-100 HQs to New Auburn, WI</small></div><b>0:15</b>
+              </button>
+              <button class="chap-btn" type="button" data-seek="30">
+                <div><strong>03 · Global Footprint</strong><small>Midwest metal to Barcelona &amp; London</small></div><b>0:30</b>
+              </button>
+              <button class="chap-btn" type="button" data-seek="45">
+                <div><strong>04 · Full Tank Rebuild</strong><small>242 shipped logs · RTX 4070 local lab</small></div><b>0:45</b>
+              </button>
+              <button class="chap-btn" type="button" data-seek="60">
+                <div><strong>05 · Bet On Me</strong><small>Q Streaming LLC industrial heavyweight</small></div><b>1:00</b>
+              </button>
+            </div>
+            <div class="video-status" id="videoStatus">
+              SOURCE: ./believe-in-me-pitch.mp4 · POSTER: ./poster-frame.jpg<br>
+              Use chapter buttons to jump directly to any beat.
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SLIDE 03: 11 YEARS IN THE FIRE -->
+  <section class="slide" data-title="11 Years In The Fire">
+    <div class="slide-inner">
+      <div class="kicker">INFORMATICA S.E.A.L. TEAM • 2008 – 2019</div>
+      <h2 class="slide-title">11 YEARS IN THE FIRE.</h2>
+      <div class="strip-4">
+        <div class="strip-cell"><div class="stat-num">19/20</div><div class="lbl">Troubled Accounts<br>Parachuted &amp; Recovered</div></div>
+        <div class="strip-cell"><div class="stat-num cyan">$4M+</div><div class="lbl">Services Delivered<br>in Two Years</div></div>
+        <div class="strip-cell"><div class="stat-num teal">7–14</div><div class="lbl">Consultants Led<br>as Consulting Manager</div></div>
+        <div class="strip-cell"><div class="stat-num mag">#1</div><div class="lbl">World-First PowerCenter<br>Grid/HA + DR (RHEL GFS)</div></div>
+      </div>
+      <div class="receipts-grid">
+        <div class="cab">
+          <div class="cab-top"><span>DAWN FOODS</span><span>8H → &lt;1H</span></div>
+          <div class="cab-body">
+            <h3>Warehouse Load Slashed</h3>
+            <p>PowerExchange CDC on AS/400 remote journals cut load time from 8+ hours to under 1 hour. Featured on <strong>informatica.com</strong>.</p>
+          </div>
+        </div>
+        <div class="cab">
+          <div class="cab-top mag"><span>MERCEDES-BENZ</span><span>+200%</span></div>
+          <div class="cab-body">
+            <h3>Longest Workflows Rescued</h3>
+            <p>Boosted longest-running workflows by 200%+, trained the TCS team on Grid/HA, and drove a $500k deal migrating off Python.</p>
+          </div>
+        </div>
+        <div class="cab">
+          <div class="cab-top yellow"><span>WEST BEND MUTUAL</span><span>−50%</span></div>
+          <div class="cab-body">
+            <h3>Real-Time SOAP/XML Cut Half</h3>
+            <p>Cut real-time SOAP/XML runtime by 50% on Windows and trained staff on production performance-tuning standards.</p>
+          </div>
+        </div>
+        <div class="cab">
+          <div class="cab-top cobalt"><span>MILWAUKEE INSURER</span><span>3 MO → 2D</span></div>
+          <div class="cab-body">
+            <h3>Outage Closed in 48 Hours</h3>
+            <p>Walked into a 3-month production outage, pulled the teams together, and killed it in 2 days: one buried IBM DB2 driver setting.</p>
+          </div>
+        </div>
+        <div class="cab">
+          <div class="cab-top yellow"><span>KOHL'S</span><span>~$2M DEAL</span></div>
+          <div class="cab-body">
+            <h3>v9 Grid/HA + Keynotes</h3>
+            <p>3-year capacity roadmap off AIX to commodity Cisco/IBM briefed to SVPs (~$2M software close) + conference &amp; user-group lectures.</p>
+          </div>
+        </div>
+        <div class="cab">
+          <div class="cab-top"><span>MICRON</span><span>$3M EXT</span></div>
+          <div class="cab-body">
+            <h3>2,080 → 7,000 Billed Hours</h3>
+            <p>Teradata + Hadoop EDW across fabrication sites (Grid/HA, Fast Clone, BDE). Zero downtime; Consultant of the Year runner-up.</p>
+          </div>
+        </div>
+        <div class="cab">
+          <div class="cab-top cobalt"><span>NAVY FEDERAL</span><span>3,000 HRS</span></div>
+          <div class="cab-body">
+            <h3>Architecture to Go-Live</h3>
+            <p>Hands-on Informatica + BI V1 install (PowerCenter, DQ, DVO, PWX CDC DB2 Mainframe) plus full go-live acceptance testing.</p>
+          </div>
+        </div>
+        <div class="cab">
+          <div class="cab-top mag"><span>VW &amp; METAL POC</span><span>2 WKS / $375K</span></div>
+          <div class="cab-body">
+            <h3>Bare-Metal Velocity</h3>
+            <p>VW: full Grid/HA on bonded NICs + Oracle RAC/InfiniBand in 2 weeks (demo a day early). Unnamed client: 2-wk PC/DQ on their metal → $375k Q-end close.</p>
+          </div>
+        </div>
+      </div>
+      <div class="quote-strip">
+        <div class="qbox">“It is the belief of the infrastructure staff that you have sent one of the best that Informatica has to offer in Jeremy.”<cite>MF Global · Infrastructure Staff (World-First Grid/HA + DR)</cite></div>
+        <div class="qbox q2">“His knowledge not only of the Informatica suite but also at the operating system level has been truly invaluable.”<cite>Dawn Foods · Client Leadership</cite></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SLIDE 04: VERIFIED MAP -->
+  <section class="slide" data-title="I've Seen It All — The Map">
+    <div class="slide-inner">
+      <div class="kicker">VERIFIED RESUME FOOTPRINT • CLICK ANY PIN OR CHIP TO INSPECT RECEIPT</div>
+      <h2 class="slide-title">I'VE SEEN IT ALL.</h2>
+      <div class="map-filters" id="mapFilters">
+        <button class="filter-btn active" type="button" data-filter="all">All Verified HQs &amp; Bases (33)</button>
+        <button class="filter-btn" type="button" data-filter="base">Home / Employer Bases (7)</button>
+        <button class="filter-btn" type="button" data-filter="client">US Enterprise Client HQs (23)</button>
+        <button class="filter-btn" type="button" data-filter="global">Global &amp; EMEA HQs (3)</button>
+      </div>
+      <div class="map-layout">
+        <div class="radar-box">
+          <div class="radar-svg-wrap" id="radarPins">
+            <svg viewBox="0 0 1000 475" width="100%" height="100%" preserveAspectRatio="none" aria-hidden="true" style="position:absolute;inset:0;opacity:.45">
+              <!-- Stylized schematic continents / flight arcs -->
+              <path d="M55,140 L265,115 L360,155 L335,280 L235,335 L155,305 L80,225 Z" fill="rgba(18,109,255,.16)" stroke="#17e6d2" stroke-width="1.5"/>
+              <path d="M250,340 L340,355 L365,445 L290,460 L240,400 Z" fill="rgba(255,63,212,.11)" stroke="#ff3fd4" stroke-width="1.3"/>
+              <path d="M505,110 L690,100 L725,220 L555,245 L495,180 Z" fill="rgba(255,233,90,.12)" stroke="#ffe95a" stroke-width="1.5"/>
+              <path d="M745,195 L895,185 L925,310 L795,330 L740,265 Z" fill="rgba(23,230,210,.12)" stroke="#17e6d2" stroke-width="1.3"/>
+              <!-- Flight arcs from Midwest hub -->
+              <path d="M235,185 Q165,145 102,215" fill="none" stroke="#ffe95a" stroke-width="2" stroke-dasharray="6 5"/>
+              <path d="M235,185 Q285,155 322,200" fill="none" stroke="#17e6d2" stroke-width="2" stroke-dasharray="6 5"/>
+              <path d="M235,185 Q410,65 568,188" fill="none" stroke="#ff3fd4" stroke-width="2.4" stroke-dasharray="7 5"/>
+              <path d="M568,188 Q705,130 828,255" fill="none" stroke="#00cfff" stroke-width="1.8" stroke-dasharray="6 5"/>
+              <path d="M235,185 Q270,310 305,402" fill="none" stroke="#ff3fd4" stroke-width="1.8" stroke-dasharray="6 5"/>
+            </svg>
+            <!-- Pins injected by JS for synchronized interactivity -->
+          </div>
+          <div class="legend-row">
+            <span><i style="background:var(--yellow)"></i>Home / Employer Base (7)</span>
+            <span><i style="background:var(--teal)"></i>Verified US Client HQ (23)</span>
+            <span><i style="background:var(--mag)"></i>Global / Multi-Region HQ (3)</span>
+          </div>
+          <div class="chip-tray" id="chipTray"></div>
+        </div>
+        <div class="cab cyan" id="inspectorCard">
+          <div class="cab-top mag"><span id="inspHeader">RECEIPT INSPECTOR</span><span id="inspTag">VERIFIED</span></div>
+          <div class="cab-body">
+            <span class="inspector-badge" id="inspBadge">HOME / BASE CITY</span>
+            <h3 id="inspTitle" style="font-size:1.45rem;margin-top:4px">New Auburn, WI</h3>
+            <p id="inspSub" style="color:var(--cyan);font-family:'Courier New',monospace;font-weight:800;font-size:.82rem"></p>
+            <p id="inspDesc" style="color:#e8f6ff"></p>
+            <ul class="inspector-list" id="inspBullets"></ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SLIDE 05: NEW AUBURN, WI — NORTHWOODS LAB -->
+  <section class="slide" data-title="New Auburn, WI — Northwoods Lab">
+    <div class="slide-inner">
+      <div class="kicker">NORTHWOODS COMMAND CENTER • WISCONSIN × CYBER-INDUSTRIAL</div>
+      <h2 class="slide-title">NEW AUBURN, WI.</h2>
+      <div class="nw-banner">
+        <p><strong>Where the Northwoods calls to the wild — and builds an industrial heavyweight.</strong> Seen the whole world — Fortune-100 boardrooms, Wall Street, Silicon Valley, Munich, Barcelona, London — and brought the fight home to the <b>Wisconsin Northwoods</b>.</p>
+        <span style="font-family:'Courier New',monospace;font-weight:900;color:var(--yellow);letter-spacing:.14em;white-space:nowrap">45.2039° N, 91.5635° W</span>
+      </div>
+      <div class="grid-3">
+        <div class="cab teal">
+          <div class="cab-top"><span>01 · ZERO GROUPTHINK</span><span>ANTI-VALLEY</span></div>
+          <div class="cab-body">
+            <h3>No Silicon Valley Echo Chamber</h3>
+            <p>Seen Redwood City, Wall Street, Munich, and Barcelona from the inside. Left coastal hype behind to build sovereign infrastructure where only working code and real customer loyalty count.</p>
+          </div>
+        </div>
+        <div class="cab yellow">
+          <div class="cab-top yellow"><span>02 · ZERO BLOAT BURN</span><span>RUNWAY EDGE</span></div>
+          <div class="cab-body">
+            <h3>No $250K/Month Burn Rate</h3>
+            <p>Coastal startups light millions on fire for glass offices before shipping v1. Operating Q Streaming LLC from New Auburn converts capital directly into bare-metal GPUs, R&amp;D, and delivery.</p>
+          </div>
+        </div>
+        <div class="cab cyan">
+          <div class="cab-top cobalt"><span>03 · SOVEREIGN METAL</span><span>RTX 4070 LAB</span></div>
+          <div class="cab-body">
+            <h3>Local-First AI in the Woods</h3>
+            <p>A 6-container CUDA stack, ~27× measured decode uplift, and bounded MCP running on private Wisconsin hardware — proving enterprise-grade AI never needs a hyperscaler leash.</p>
+          </div>
+        </div>
+        <div class="cab mag">
+          <div class="cab-top mag"><span>04 · 10× OUTPUT</span><span>242 SHIPPED</span></div>
+          <div class="cab-body">
+            <h3>Out-Shipping Coastal Teams</h3>
+            <p>242 dated shipped logs and 801+ commits across 15 repos since Sep 1 — one relentless builder in the Northwoods out-shipping coastal teams with 10× the headcount and overhead.</p>
+          </div>
+        </div>
+        <div class="cab">
+          <div class="cab-top"><span>05 · MIDWEST GRIT</span><span>FRONTIER DNA</span></div>
+          <div class="cab-body">
+            <h3>Zero Quit, 100% Ownership</h3>
+            <p>Forged in northern Wisconsin winters and 19/20 Fortune-100 crisis rescues. Frontier independence means no handoffs and no excuses — isolate the root cause and ship the fix.</p>
+          </div>
+        </div>
+        <div class="cab teal">
+          <div class="cab-top yellow"><span>06 · GLOBAL REACH</span><span>NORTHWOODS → WORLD</span></div>
+          <div class="cab-body">
+            <h3>Wild Roots, Industrial Scale</h3>
+            <p>Fiber-connected to every enterprise room from New York to Munich, anchored by pure signal in the woods. Where the Northwoods calls to the wild — and builds an industrial heavyweight.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SLIDE 06: WHAT'S LEFT IN THE TANK -->
+  <section class="slide" data-title="What's Left In The Tank">
+    <div class="slide-inner">
+      <div class="kicker yellow">DELIBERATE AI REBUILD • AUG 2024 – DEC 2026</div>
+      <h2 class="slide-title">THE ENGINE IS REDLINING.</h2>
+      <div class="rpm-bar" aria-hidden="true"><div class="rpm-fill"></div></div>
+      <div class="strip-4">
+        <div class="strip-cell"><div class="stat-num">242</div><div class="lbl">Dated Shipped Logs<br>in House Hub</div></div>
+        <div class="strip-cell"><div class="stat-num cyan">801+</div><div class="lbl">Commits Across 15 Repos<br>Since Sep 1</div></div>
+        <div class="strip-cell"><div class="stat-num teal">55</div><div class="lbl">Public GitHub Repos<br>@jpanasuk-netizen</div></div>
+        <div class="strip-cell"><div class="stat-num mag">~27×</div><div class="lbl">Local Decode Uplift<br>1.39 → 37.47 tok/s</div></div>
+      </div>
+      <div class="grid-3">
+        <div class="cab cyan">
+          <div class="cab-top"><span>LOCAL GRID SUITE</span><span>RTX 4070 LAB</span></div>
+          <div class="cab-body">
+            <h3>Bare-Metal Local AI Telemetry</h3>
+            <p>Running local LLMs on an RTX 4070 in New Auburn, WI: 6-container Tabby Tavern CUDA stack, SQLite telemetry, GPU routing (~76 tok/s warm stream), and bounded <code>dockroot-mcp</code>.</p>
+          </div>
+        </div>
+        <div class="cab mag">
+          <div class="cab-top mag"><span>CONNECTURE AI BUS</span><span>36+ PRS</span></div>
+          <div class="cab-body">
+            <h3>Multi-Agent Coordination</h3>
+            <p>Built Connecture AI bus, Mission Control, Executive HQ, Watercooler, and Tauri desktop — keeping a human gate on anything that sends, spends, or goes public.</p>
+          </div>
+        </div>
+        <div class="cab yellow">
+          <div class="cab-top yellow"><span>TERMY X</span><span>RC.16 LIVE</span></div>
+          <div class="cab-body">
+            <h3>Terminal-Native Operator Tooling</h3>
+            <p>Shipped Termy X through rc.16 with image attach and unified architecture; launched publicly across Show HN, LinkedIn, Dev.to, and Facebook.</p>
+          </div>
+        </div>
+        <div class="cab">
+          <div class="cab-top cobalt"><span>SIZE IT RIGHT!</span><span>10 BOOKS</span></div>
+          <div class="cab-body">
+            <h3>10 Full Books + 10 EPUBs</h3>
+            <p>Published the SIZE IT RIGHT! library paired directly with working calculators — turning real-world engineering sizing into owned media assets.</p>
+          </div>
+        </div>
+        <div class="cab teal">
+          <div class="cab-top"><span>SEO CALCULATOR FLEET</span><span>9 SITES + IOS</span></div>
+          <div class="cab-body">
+            <h3>Real-World Utility Traffic</h3>
+            <p>9 SEO calculator domains (generator, solar, battery bank, welding, HVAC, trailer tow, chicken coop, aquarium + sister properties) plus a SwiftUI iPhone app.</p>
+          </div>
+        </div>
+        <div class="cab">
+          <div class="cab-top mag"><span>HOUSE HUB LEDGER</span><span>171 CARDS</span></div>
+          <div class="cab-body">
+            <h3>Receipt-First Discipline</h3>
+            <p>171 Museum of Stolen Fire cards, dated weekly ledgers, and live deployments. Not winding down after 20 years — accelerating harder than founders half his age.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SLIDE 07: LIGHTWEIGHT VS HEAVYWEIGHT -->
+  <section class="slide" data-title="Lightweight vs Heavyweight">
+    <div class="slide-inner">
+      <div class="kicker">ATTACK TIRED IDEAS, NEVER PEOPLE • POSITIONING</div>
+      <h2 class="slide-title">PAST "LIGHTWEIGHT AI GUY" → HEAVYWEIGHT.</h2>
+      <div class="vs-controls" id="vsControls">
+        <button class="filter-btn active" type="button" data-vs="both">Side-by-Side Comparison</button>
+        <button class="filter-btn" type="button" data-vs="light">Spotlight: Lightweight AI Hype</button>
+        <button class="filter-btn" type="button" data-vs="heavy">Spotlight: Industrial Heavyweight</button>
+      </div>
+      <div class="vs-grid">
+        <div class="cab mag vs-col light" id="vsLight">
+          <div class="cab-top mag"><span>THE TIRED MODEL</span><span>"LIGHTWEIGHT AI GUY"</span></div>
+          <div class="cab-body">
+            <div class="vs-row"><strong>Architecture</strong><span>Thin prompt wrappers rented on someone else's cloud API with zero visibility underneath.</span></div>
+            <div class="vs-row"><strong>When It Breaks</strong><span>Checks the vendor status page, shrugs, and tweets about the next model release.</span></div>
+            <div class="vs-row"><strong>Delivery</strong><span>Six-month "AI transformation committee" that produces slide decks and zero running metal.</span></div>
+            <div class="vs-row"><strong>Security</strong><span>Hands autonomous agents raw credentials and hopes nothing expensive goes out the door.</span></div>
+            <div class="vs-row"><strong>Proof</strong><span>Cherry-picked screenshots, borrowed demos, and hype threads with no production uptime.</span></div>
+            <div class="vs-row"><strong>Pedigree</strong><span>Discovered AI last Tuesday; never carried a pager for a Fortune-100 data warehouse.</span></div>
+          </div>
+        </div>
+        <div class="cab teal vs-col heavy" id="vsHeavy">
+          <div class="cab-top"><span>Q STREAMING LLC</span><span>INDUSTRIAL HEAVYWEIGHT</span></div>
+          <div class="cab-body">
+            <div class="vs-row"><strong>Architecture</strong><span>Sovereign, local-first CUDA + Grid/HA stacks you own, measure, and control end-to-end.</span></div>
+            <div class="vs-row"><strong>When It Breaks</strong><span>Reads OS, driver, GPU, and SQLite telemetry; isolates the buried root cause in 48 hours.</span></div>
+            <div class="vs-row"><strong>Delivery</strong><span><strong>Implement your AI stack in 3 days; learn to run it yourself in 21.</strong></span></div>
+            <div class="vs-row"><strong>Security</strong><span>Bounded MCP (<code>dockroot-mcp</code>) + strict human gates on anything that sends, spends, or publishes.</span></div>
+            <div class="vs-row"><strong>Proof</strong><span>19/20 crisis rescues, 242 dated shipped logs, 801+ commits, and ~27× measured decode uplift.</span></div>
+            <div class="vs-row"><strong>Pedigree</strong><span>20 years running mission-critical enterprise data platforms for banks, automakers &amp; insurers.</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SLIDE 08: THE NOBEL TRAJECTORY -->
+  <section class="slide" data-title="The Nobel Trajectory">
+    <div class="slide-inner">
+      <div class="kicker yellow">THE MISSION • GLOBAL SCALE</div>
+      <h2 class="slide-title">THE NOBEL TRAJECTORY.</h2>
+      <div class="nobel-top">
+        <div class="nobel-quote">
+          <p>Taking <b>Q Streaming LLC</b> from a Wisconsin Northwoods local-AI lab to an industrial heavyweight that puts <b>sovereign, private, enterprise-grade AI</b> into the hands of everyday people and small businesses — democratizing intelligence, eliminating gatekeepers, and elevating human capability globally.</p>
+        </div>
+        <div class="nobel-qa">
+          <div class="qa-tag">★ WHEN THEY ASK ABOUT THE NOBEL ★</div>
+          <p class="qa-lead">“Half-joking about the medal. Dead serious about the bar.”</p>
+          <p class="qa-body">“Call it my North Star, not my KPI: putting sovereign, private, enterprise-grade AI on normal hardware in the hands of everyday people and small businesses so they don't get steamrolled isn't a cute SaaS app — it's economic peace.”</p>
+        </div>
+      </div>
+      <div class="grid-3">
+        <div class="cab cyan">
+          <div class="cab-top"><span>PILLAR 01</span><span>DEMOCRATIZE</span></div>
+          <div class="cab-body">
+            <h3>Kill the Gatekeepers</h3>
+            <p>Fortune-100 engineering discipline shouldn't stay locked behind $500k consulting retainers. Package 20 years of enterprise Grid/HA rigor so a 3-person shop runs like a giant.</p>
+          </div>
+        </div>
+        <div class="cab yellow">
+          <div class="cab-top yellow"><span>PILLAR 02</span><span>SOVEREIGNTY</span></div>
+          <div class="cab-body">
+            <h3>Private Metal, Owned Forever</h3>
+            <p>When small businesses and families run their own local-first AI stack, their data stays theirs, their margins stay theirs, and no platform can flip a switch and shut them off.</p>
+          </div>
+        </div>
+        <div class="cab mag">
+          <div class="cab-top mag"><span>PILLAR 03</span><span>HUMAN AGENCY</span></div>
+          <div class="cab-body">
+            <h3>Multiply Every Builder</h3>
+            <p>Software that keeps a human in command of every action that sends, spends, or goes public — turning everyday operators anywhere on Earth into one-person industrial powerhouses.</p>
+          </div>
+        </div>
+      </div>
+      <div class="trajectory-rail">
+        <div class="traj-step"><div class="step-n">STAGE 01 · PROVEN</div><h4>New Auburn, WI (Northwoods Lab)</h4><p>RTX 4070 bare metal, 242 shipped logs, zero coastal burn, 3-day / 21-day playbook.</p></div>
+        <div class="traj-step" style="border-color:var(--cyan2)"><div class="step-n">STAGE 02 · SCALE</div><h4>Global Sovereign AI Heavyweight</h4><p>Q Streaming LLC local-first AI stacks deployed across SMBs and enterprises worldwide.</p></div>
+        <div class="traj-step" style="border-color:var(--yellow)"><div class="step-n">STAGE 03 · NORTH STAR</div><h4>Nobel Peace Prize Trajectory</h4><p>Private, unstoppable intelligence in everyday hands — economic peace at global scale.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SLIDE 09: BET ON ME -->
+  <section class="slide" data-title="Bet On Me">
+    <div class="slide-inner">
+      <div class="close-box">
+        <div>
+          <div class="kicker yellow">GAME NOT OVER • PRESS START <span class="rec-dot">▮</span></div>
+          <h1 class="hero-title" style="margin-bottom:10px">BET ON ME.</h1>
+          <p class="lede" style="margin-bottom:10px">20 years saving Fortune-100 data platforms. 24 months rebuilding on bare metal. Zero quit. Full tank.</p>
+          <p class="sub" style="margin-bottom:18px"><strong>Jeremy Panasuk</strong> · Founder, <strong>Q Streaming LLC</strong> · New Auburn, WI.<br><em>"Customer satisfaction is worthless; customer loyalty is priceless."</em></p>
+          <div class="cta-row">
+            <a class="btn yellow" href="mailto:jpanasuk@qstreamingllc.com">✉ Email Jeremy</a>
+            <a class="btn" href="https://qstreamingllc.com" target="_blank" rel="noopener">▶ qstreamingllc.com</a>
+            <button class="btn ghost" type="button" data-goto="0">↺ Replay Deck</button>
+          </div>
+        </div>
+        <div class="contact-grid">
+          <div class="contact-item"><span>Founder</span><a href="https://qstreamingllc.com" target="_blank" rel="noopener">Jeremy Panasuk</a></div>
+          <div class="contact-item"><span>Company</span><a href="https://qstreamingllc.com" target="_blank" rel="noopener">Q Streaming LLC · New Auburn, WI</a></div>
+          <div class="contact-item"><span>Email</span><a href="mailto:jpanasuk@qstreamingllc.com">jpanasuk@qstreamingllc.com</a></div>
+          <div class="contact-item"><span>Website</span><a href="https://qstreamingllc.com" target="_blank" rel="noopener">https://qstreamingllc.com</a></div>
+          <div class="contact-item"><span>X / Company</span><a href="https://x.com/QStreamingLLC" target="_blank" rel="noopener">@QStreamingLLC</a></div>
+          <div class="contact-item"><span>X / Founder</span><a href="https://x.com/Jasper_Black" target="_blank" rel="noopener">@Jasper_Black</a></div>
+        </div>
+      </div>
+      <div class="sunset-wrap" aria-hidden="true"><div class="sunset"></div></div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="dock">
+  <button class="nav-btn" id="prevBtn" type="button" aria-label="Previous slide">◀ PREV</button>
+  <div class="dots" id="dots" role="tablist" aria-label="Slide navigation"></div>
+  <span class="kbd-hint">← / → · SPACE · 1–9 · F</span>
+  <button class="nav-btn" id="nextBtn" type="button" aria-label="Next slide">NEXT ▶</button>
+</footer>
+
+<script>
+(function(){
+  const slides = Array.from(document.querySelectorAll('.slide'));
+  const dotsWrap = document.getElementById('dots');
+  const prevBtn = document.getElementById('prevBtn');
+  const nextBtn = document.getElementById('nextBtn');
+  const counterEl = document.getElementById('slideCounter');
+  const fsBtn = document.getElementById('fsBtn');
+  let current = 0;
+
+  // Build clickable progress rail dots
+  slides.forEach((s, idx) => {
+    const b = document.createElement('button');
+    b.type = 'button';
+    b.className = 'dot' + (idx === 0 ? ' active' : '');
+    b.title = `${String(idx + 1).padStart(2,'0')} · ${s.dataset.title || ''}`;
+    b.setAttribute('aria-label', `Go to slide ${idx + 1}: ${s.dataset.title || ''}`);
+    b.addEventListener('click', () => goTo(idx));
+    dotsWrap.appendChild(b);
+  });
+  const dotBtns = Array.from(dotsWrap.querySelectorAll('.dot'));
+
+  function goTo(index){
+    const target = Math.max(0, Math.min(slides.length - 1, index));
+    if(target === current) return;
+    const prev = current;
+    slides[prev].classList.remove('active');
+    slides[prev].classList.toggle('prev-out', target > prev);
+    slides[target].classList.remove('prev-out');
+    slides[target].classList.add('active');
+    slides[target].scrollTop = 0;
+    current = target;
+    updateChrome();
+    // Pause video if leaving slide 2
+    const vid = document.getElementById('pitchVideo');
+    if(prev === 1 && vid && !vid.paused) vid.pause();
+  }
+
+  function updateChrome(){
+    counterEl.textContent = `${String(current + 1).padStart(2,'0')} / ${String(slides.length).padStart(2,'0')}`;
+    prevBtn.disabled = current === 0;
+    nextBtn.disabled = current === slides.length - 1;
+    dotBtns.forEach((d, i) => d.classList.toggle('active', i === current));
+    history.replaceState(null, '', `#slide-${current + 1}`);
+  }
+
+  prevBtn.addEventListener('click', () => goTo(current - 1));
+  nextBtn.addEventListener('click', () => goTo(current + 1));
+
+  document.querySelectorAll('[data-goto]').forEach(el => {
+    el.addEventListener('click', () => goTo(parseInt(el.dataset.goto, 10)));
+  });
+
+  // Keyboard controls
+  document.addEventListener('keydown', (e) => {
+    const tag = (e.target && e.target.tagName) || '';
+    if(tag === 'INPUT' || tag === 'TEXTAREA') return;
+    if(e.key === 'ArrowRight' || e.key === 'PageDown'){ e.preventDefault(); goTo(current + 1); }
+    else if(e.key === 'ArrowLeft' || e.key === 'PageUp'){ e.preventDefault(); goTo(current - 1); }
+    else if(e.key === ' ' && tag !== 'BUTTON' && tag !== 'A' && tag !== 'VIDEO'){ e.preventDefault(); goTo(current + 1); }
+    else if(e.key === 'Home'){ e.preventDefault(); goTo(0); }
+    else if(e.key === 'End'){ e.preventDefault(); goTo(slides.length - 1); }
+    else if(e.key >= '1' && e.key <= '9'){ e.preventDefault(); goTo(parseInt(e.key, 10) - 1); }
+    else if(e.key === 'f' || e.key === 'F'){ e.preventDefault(); toggleFullscreen(); }
+  });
+
+  // Touch swipe navigation on mobile
+  let touchX = 0, touchY = 0;
+  document.getElementById('deck').addEventListener('touchstart', (e) => {
+    if(e.touches.length !== 1) return;
+    touchX = e.touches[0].clientX;
+    touchY = e.touches[0].clientY;
+  }, {passive:true});
+  document.getElementById('deck').addEventListener('touchend', (e) => {
+    if(!e.changedTouches.length) return;
+    const dx = e.changedTouches[0].clientX - touchX;
+    const dy = e.changedTouches[0].clientY - touchY;
+    if(Math.abs(dx) > 55 && Math.abs(dx) > Math.abs(dy) * 1.4){
+      if(dx < 0) goTo(current + 1);
+      else goTo(current - 1);
+    }
+  }, {passive:true});
+
+  function toggleFullscreen(){
+    if(!document.fullscreenElement){
+      document.documentElement.requestFullscreen && document.documentElement.requestFullscreen().catch(()=>{});
+    } else {
+      document.exitFullscreen && document.exitFullscreen().catch(()=>{});
+    }
+  }
+  fsBtn.addEventListener('click', toggleFullscreen);
+
+  // Hash deep-link support (#slide-4)
+  const m = location.hash.match(/^#slide-(\d+)$/);
+  if(m){
+    const idx = parseInt(m[1], 10) - 1;
+    if(idx >= 0 && idx < slides.length){
+      slides[0].classList.remove('active');
+      slides[idx].classList.add('active');
+      current = idx;
+    }
+  }
+  updateChrome();
+
+  // Slide 2: Video player + overlay + chapter jump
+  const video = document.getElementById('pitchVideo');
+  const overlay = document.getElementById('playOverlay');
+  const videoStatus = document.getElementById('videoStatus');
+  const chapBtns = Array.from(document.querySelectorAll('.chap-btn'));
+
+  function startVideo(){
+    overlay.classList.add('hidden');
+    video.play().catch(() => {
+      videoStatus.innerHTML = 'READY: Place <code>believe-in-me-pitch.mp4</code> &amp; <code>poster-frame.jpg</code> in this folder to play inline.';
+    });
+  }
+  overlay.addEventListener('click', startVideo);
+  overlay.addEventListener('keydown', (e) => { if(e.key === 'Enter' || e.key === ' '){ e.preventDefault(); startVideo(); }});
+  video.addEventListener('play', () => overlay.classList.add('hidden'));
+  video.addEventListener('pause', () => { if(video.currentTime === 0) overlay.classList.remove('hidden'); });
+  video.addEventListener('error', () => {
+    videoStatus.innerHTML = 'VIDEO SLOT WIRED: <code>./believe-in-me-pitch.mp4</code> (poster <code>./poster-frame.jpg</code>) will auto-load once rendered into this folder.';
+  });
+  chapBtns.forEach(btn => {
+    btn.addEventListener('click', () => {
+      chapBtns.forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      const sec = parseFloat(btn.dataset.seek || '0');
+      overlay.classList.add('hidden');
+      try{ video.currentTime = sec; }catch(_){}
+      video.play().catch(()=>{});
+    });
+  });
+
+  // Slide 4: Interactive Verified Map Data (100% sourced from resumes + verified corporate HQs)
+  const stops = [
+    // --- HOME / EMPLOYER BASES (7) ---
+    {
+      id:'new-auburn', name:'New Auburn, WI', cat:'base', label:'HOME BASE · Q STREAMING HQ',
+      sub:'Q Streaming LLC HQ · Northwoods Local-AI Lab (Aug 2024 – Present)',
+      desc:'Current home base and sovereign local-AI command center running a 6-container CUDA stack on an RTX 4070.',
+      bullets:[
+        'Founder, Q Streaming LLC — 242 dated shipped logs in House Hub & 801+ commits since Sep 1.',
+        'Local Grid Suite (~27× decode uplift), Connecture AI bus, dockroot-mcp, Termy X, 10 books & 9 SEO calculator sites.'
+      ]
+    },
+    {
+      id:'eau-claire', name:'Eau Claire, WI', cat:'base', label:'HOME / BASE CITY',
+      sub:'University of Wisconsin–Eau Claire · B.B.A. MIS (2004)',
+      desc:'Academic foundation and Wisconsin base listed on Jeremy’s Service Resume.',
+      bullets:[
+        'Earned B.B.A. in Management Information Systems from UW–Eau Claire (2004).',
+        'Community Coffee Shop Initiative volunteer operations in Eau Claire, WI.'
+      ]
+    },
+    {
+      id:'st-croix', name:'St. Croix Falls, WI', cat:'base', label:'HOME / ORIGIN BASE',
+      sub:'Fireworks Forever · Inventory Manager & Class B Shooter (1996 – 2005)',
+      desc:'Where operational grit and the customer-loyalty rule were forged before Fortune-100 data grids.',
+      bullets:[
+        'Managed $800K+ seasonal stock with <3-month turnover and 6 consecutive years of profit growth.',
+        'PGI 1.3G "B" Professional Class pyrotechnics shooter — load, wire, shoot, tear down.'
+      ]
+    },
+    {
+      id:'milwaukee', name:'Milwaukee, WI', cat:'base', label:'BASE & RESCUE HUB',
+      sub:'Milwaukee-Based Insurance Client · S.E.A.L. Outage Rescue',
+      desc:'Textbook parachute rescue: ended a three-month production outage in 48 hours.',
+      bullets:[
+        'Pulled internal teams together, audited every layer, and isolated one buried IBM DB2 driver setting.',
+        'Restored production stability in 2 days.'
+      ]
+    },
+    {
+      id:'minneapolis', name:'Minneapolis, MN', cat:'base', label:'EMPLOYER & METRO HUB',
+      sub:'MOBE (2023–2024) · TCS (2020–2021) · Prime Therapeutics · Merrill Corp',
+      desc:'Primary Twin Cities engineering base across multiple enterprise chapters and client accounts.',
+      bullets:[
+        'MOBE (Sr. Software Developer): Talend 8, GitLab CI/CD, Redshift/SQL Server, 99.99% stability.',
+        'TCS (Informatica Specialist): PepsiCo, Ace Hardware, Ameriprise Financial (24×7 EDG).',
+        'Prime Therapeutics (Sr. Integration Engineer) & Merrill Corp (Time Inc. Salesforce lift-and-shift).'
+      ]
+    },
+    {
+      id:'chicago', name:'Chicago, IL', cat:'base', label:'BASE & CLIENT HUB',
+      sub:'Chicago Base (60618) & MF Global Regional Operations Hub',
+      desc:'Verified residence on JAP_TCS.docx and major Midwest operational anchor for MF Global’s global Grid/HA platform.',
+      bullets:[
+        'Managed Informatica platform releases and L4 troubleshooting across Chicago, New York, UK, and India.'
+      ]
+    },
+    {
+      id:'wpb', name:'West Palm Beach, FL', cat:'base', label:'HOME / TRAVEL BASE',
+      sub:'Florida Base During Full-Time National & Global Consulting Travel',
+      desc:'Verified Florida residence during Jeremy’s full-time Informatica S.E.A.L. Team & TCS consulting years.',
+      bullets:[
+        'Home base while traveling full-time nationwide and internationally for Fortune-100 data-grid engagements.'
+      ]
+    },
+
+    // --- VERIFIED US ENTERPRISE CLIENT HQs (23) ---
+    {
+      id:'informatica', name:'Informatica · Redwood City, CA', cat:'client', label:'EMPLOYER HQ · REDWOOD CITY, CA',
+      sub:'Informatica Corporation HQ · S.E.A.L. Team & Consulting Manager (2008 – 2019)',
+      desc:'11 years at Informatica Professional Services — promoted from Analyst to Consulting Manager.',
+      bullets:[
+        'S.E.A.L. (Strategic Accounts, Enablement & Logistics) escalation lead: 20 crisis accounts in → 19 recovered.',
+        'Led teams of 7–14 consultants; $4M+ services in two years; v7–v10 upgrade specialist.'
+      ]
+    },
+    {
+      id:'seagate', name:'Seagate · Fremont, CA', cat:'client', label:'VERIFIED CLIENT HQ · FREMONT, CA',
+      sub:'Seagate Technology · Operational HQ (Fremont, CA)',
+      desc:'Named Manufacturing vertical enterprise account delivered during Informatica Professional Services tenure.',
+      bullets:[
+        'Delivered enterprise Informatica data-integration architecture and platform support for global storage manufacturing.'
+      ]
+    },
+    {
+      id:'uc-oakland', name:'Univ. of California · Oakland, CA', cat:'client', label:'VERIFIED CLIENT HQ · OAKLAND, CA',
+      sub:'University of California · Office of the President HQ (Oakland, CA)',
+      desc:'Named Higher Learning enterprise account in Jeremy’s Informatica Professional Services portfolio.',
+      bullets:[
+        'Supported enterprise Informatica data integration across the University of California system.'
+      ]
+    },
+    {
+      id:'farmers', name:'Farmers Insurance · Woodland Hills, CA', cat:'client', label:'VERIFIED CLIENT HQ · LOS ANGELES, CA',
+      sub:'Farmers Insurance Group HQ (Woodland Hills / Los Angeles, CA)',
+      desc:'Enterprise insurance integration engineering on Linux.',
+      bullets:[
+        'Delivered Linux SOAP/REST Informatica platform engineering and production support.'
+      ]
+    },
+    {
+      id:'micron', name:'Micron · Boise, ID', cat:'client', label:'VERIFIED CLIENT HQ · BOISE, ID',
+      sub:'Micron Technology HQ (Boise, ID) · 2,080 → 7,000 Billed Hours',
+      desc:'Unified Teradata + Hadoop EDW across disparate semiconductor fabrication sites with zero downtime.',
+      bullets:[
+        'Scaled engagement from 2,080 to 7,000 hours with $3M in resource extensions and ongoing ELAs.',
+        'Delivered PowerCenter Grid/HA, PowerExchange, Fast Clone, Big Data Edition; Consultant of the Year runner-up.'
+      ]
+    },
+    {
+      id:'toyota', name:'Toyota NA · Plano, TX', cat:'client', label:'VERIFIED CLIENT HQ · PLANO, TX',
+      sub:'Toyota Motor North America HQ (Plano, TX · formerly Torrance, CA)',
+      desc:'Multi-product Engine Management go-live with unanimous 5/5 client ratings.',
+      bullets:[
+        'Delivered $800k Engine Management multi-product Informatica go-live.',
+        'Every consultant on the team earned 5/5 client ratings.'
+      ]
+    },
+    {
+      id:'ivy-funds', name:'Ivy Funds · Overland Park, KS', cat:'client', label:'VERIFIED CLIENT HQ · OVERLAND PARK, KS',
+      sub:'Waddell & Reed / Ivy Funds HQ (Overland Park, KS)',
+      desc:'Financial services Informatica Grid/HA architecture and production support.',
+      bullets:[
+        'Delivered Informatica PowerCenter Grid/HA architecture and operational stability for asset-management data workflows.'
+      ]
+    },
+    {
+      id:'cargill', name:'Cargill & Horizon Milling · Wayzata, MN', cat:'client', label:'VERIFIED CLIENT HQ · WAYZATA, MN',
+      sub:'Cargill HQ & Horizon Milling (Cargill/CHS JV · Wayzata / Minnetonka, MN)',
+      desc:'Early enterprise proving ground supporting 20+ warehouses and ODS systems 24/7.',
+      bullets:[
+        'Built Demantra forecasting and SAS activity-based costing marts across Cargill & Horizon Milling.',
+        'Won Cargill CFO Award (Sept 2005 — 6 per year) and Quarterly Excellence Award (Oct 2006).'
+      ]
+    },
+    {
+      id:'ameriprise', name:'Ameriprise · Minneapolis, MN', cat:'client', label:'VERIFIED CLIENT HQ · MINNEAPOLIS, MN',
+      sub:'Ameriprise Financial HQ (Minneapolis, MN) · 24×7 EDG Platform',
+      desc:'Enterprise Data Governance initiative connecting core financial systems to the Informatica governance suite.',
+      bullets:[
+        'Supported Informatica Data Quality (IDQ), Enterprise Data Catalog (EDC), and Axon across 200+ critical data elements.',
+        'Maintained 24×7 platform uptime, bug fixes, patches, and local data governance rollouts.'
+      ]
+    },
+    {
+      id:'kohls', name:'Kohl’s · Menomonee Falls, WI', cat:'client', label:'VERIFIED CLIENT HQ · MENOMONEE FALLS, WI',
+      sub:'Kohl’s Corporation HQ (Menomonee Falls, WI) · ~$2M Software Close',
+      desc:'Informatica v9 Grid/HA capacity planning, AIX-to-commodity cutover roadmap, and executive briefings.',
+      bullets:[
+        'Sized 3-year growth curve on commodity Cisco/IBM hardware; briefed through Senior VPs to close ~$2M in software.',
+        'Delivered DQ/MDM POCs on real client data when standard VM labs were insufficient.'
+      ]
+    },
+    {
+      id:'west-bend', name:'West Bend Mutual · West Bend, WI', cat:'client', label:'VERIFIED CLIENT HQ · WEST BEND, WI',
+      sub:'West Bend Mutual Insurance HQ (West Bend, WI) · −50% Runtime',
+      desc:'Real-time SOAP/XML performance rescue and internal team enablement.',
+      bullets:[
+        'Cut real-time SOAP-based XML source/target runtime by 50% on Windows.',
+        'Trained internal engineering staff on repeatable production performance-tuning standards.'
+      ]
+    },
+    {
+      id:'ace-hardware', name:'Ace Hardware · Oak Brook, IL', cat:'client', label:'VERIFIED CLIENT HQ · OAK BROOK, IL',
+      sub:'Ace Hardware Corporation HQ (Oak Brook, IL) · Big Data Transition',
+      desc:'Transitioned legacy Teradata Warehouse workloads to the Informatica Big Data Ecosystem.',
+      bullets:[
+        'Converted PowerCenter workflows into Informatica Big Data Engineering objects and runtimes with business & QA teams.'
+      ]
+    },
+    {
+      id:'state-farm', name:'State Farm · Bloomington, IL', cat:'client', label:'VERIFIED CLIENT HQ · BLOOMINGTON, IL',
+      sub:'State Farm Insurance HQ (Bloomington, IL)',
+      desc:'Named Insurance vertical enterprise account in Jeremy’s Informatica Professional Services portfolio.',
+      bullets:[
+        'Delivered enterprise Informatica platform architecture and security/operations best practices.'
+      ]
+    },
+    {
+      id:'dawn-foods', name:'Dawn Foods · Jackson, MI', cat:'client', label:'VERIFIED CLIENT HQ · JACKSON, MI',
+      sub:'Dawn Food Products HQ (Jackson, MI) · 8h → <1h Warehouse Load',
+      desc:'Flagship PowerExchange CDC transformation featured publicly on informatica.com.',
+      bullets:[
+        'Implemented PowerExchange CDC on AS/400 remote journals, slashing warehouse loads from 8+ hours to under 1 hour.',
+        'Client quote: “His knowledge not only of the Informatica suite but also at the OS level has been truly invaluable.”'
+      ]
+    },
+    {
+      id:'ohio-state', name:'Ohio State Univ. · Columbus, OH', cat:'client', label:'VERIFIED CLIENT HQ · COLUMBUS, OH',
+      sub:'The Ohio State University HQ (Columbus, OH)',
+      desc:'Named Higher Learning enterprise account delivered through Informatica Professional Services.',
+      bullets:[
+        'Supported enterprise Informatica data-integration architecture for higher-education systems.'
+      ]
+    },
+    {
+      id:'smith-nephew', name:'Smith & Nephew · Memphis, TN', cat:'client', label:'US CLIENT HQ · MEMPHIS, TN (UK GLOBAL)',
+      sub:'Smith & Nephew US HQ (Memphis, TN) · Global HQ Watford, UK · $600k',
+      desc:'Deployed an FDA-validated Informatica platform environment for global med-tech operations.',
+      bullets:[
+        'Delivered $600k FDA-validated Informatica deployment and resolved critical licensing & resource contention.'
+      ]
+    },
+    {
+      id:'mercedes-benz', name:'Mercedes-Benz USA · Sandy Springs, GA', cat:'client', label:'VERIFIED CLIENT HQ · ATLANTA, GA',
+      sub:'Mercedes-Benz USA HQ (Sandy Springs / Atlanta, GA · formerly Montvale, NJ)',
+      desc:'Rescued longest-running enterprise workflows with a +200% performance gain.',
+      bullets:[
+        'Boosted longest-running workflows by 200%+, trained the TCS delivery team on Grid/HA, and drove a $500k migration deal.'
+      ]
+    },
+    {
+      id:'navy-federal', name:'Navy Federal · Vienna, VA', cat:'client', label:'VERIFIED CLIENT HQ · VIENNA, VA',
+      sub:'Navy Federal Credit Union HQ (Vienna, VA) · 3,000-Hour V1 Program',
+      desc:'End-to-end Informatica + BI V1 platform delivery from initial architecture through go-live.',
+      bullets:[
+        'Built 3,000-hour resourcing plan and hands-on install: PowerCenter Grid/HA, DQ, DVO, Metadata Manager, PWX CDC DB2 Mainframe.',
+        'Authored the “Informatica Technical Stack” go-live acceptance testing strategy and mentored NFCU staff.'
+      ]
+    },
+    {
+      id:'vw-america', name:'VW Group of America · Reston, VA', cat:'client', label:'VERIFIED CLIENT HQ · RESTON, VA',
+      sub:'Volkswagen Group of America HQ (Reston, VA · relocated from Herndon, VA)',
+      desc:'Complete production-grade PowerCenter Grid/HA built in two weeks — demoed live a day early.',
+      bullets:[
+        'Engineered bonded dual-NIC networking, Oracle RAC on InfiniBand, and three 8-core PowerCenter servers in 14 days.',
+        'Four customer consultants shadowed the entire build while parallel DQ pressure was burning down.'
+      ]
+    },
+    {
+      id:'fed-philly', name:'Fed Reserve Philly · Philadelphia, PA', cat:'client', label:'VERIFIED CLIENT HQ · PHILADELPHIA, PA',
+      sub:'Federal Reserve Bank of Philadelphia HQ (Philadelphia, PA)',
+      desc:'Authored mission-critical Grid/HA and security standards for central-bank infrastructure.',
+      bullets:[
+        'Defined PowerCenter Grid/HA best practices on Windows with migration roadmap to UNIX.',
+        'Developed banking & insurance security playbooks adopted across financial accounts.'
+      ]
+    },
+    {
+      id:'nyc-wallstreet', name:'BNY / JPMC / MF Global · New York, NY', cat:'client', label:'WALL STREET CLIENT HQs · NEW YORK, NY',
+      sub:'BNY Mellon ($2.3M+) · JPMorgan Chase ($10M+) · MF Global · Time Inc.',
+      desc:'High-stakes Wall Street & media enterprise architecture with C-suite visibility.',
+      bullets:[
+        'BNY Mellon: Grid/HA on IBM hardware with Senior VPs & Informatica CEO Sohaib Abbasi ($2.3M+ close).',
+        'JPMorgan Chase: Enterprise Grid/HA DW & CoE roadmaps ($10M+ ELA/PS influenced).',
+        'MF Global: World-first PowerCenter Grid/HA + DR on RHEL GFS 1.0 (20+ nodes) · Time Inc. SFDC lift-and-shift.'
+      ]
+    },
+    {
+      id:'pepsico', name:'PepsiCo · Purchase, NY', cat:'client', label:'VERIFIED CLIENT HQ · PURCHASE, NY',
+      sub:'PepsiCo Global HQ (Purchase, NY) · NA & LATAM Grid/HA + DIH',
+      desc:'Follow-the-sun administration across North America and Latin America enterprise platforms.',
+      bullets:[
+        'Led Informatica v9 → v10 upgrade with zero data loss across NA/LATAM Grid and Data Integration Hub.',
+        'Spearheaded Teradata → Big Data Ecosystem transition (~40% analytics lift) with offshore follow-the-sun coordination.'
+      ]
+    },
+    {
+      id:'harvard', name:'Harvard Univ. · Cambridge, MA', cat:'client', label:'VERIFIED CLIENT HQ · CAMBRIDGE, MA',
+      sub:'Harvard University HQ (Cambridge, MA) · Version 9 Migration',
+      desc:'Enterprise Version 9 upgrade, Solaris offload, and hypercare resourcing.',
+      bullets:[
+        'Led Version 9 migration and Solaris 8.1.1 offload with full resource planning through production hypercare.'
+      ]
+    },
+
+    // --- GLOBAL & MULTI-REGION HQs (3) ---
+    {
+      id:'chubb', name:'Chubb · Zurich, CH / Warren, NJ', cat:'global', label:'GLOBAL CLIENT HQ · ZURICH / WARREN NJ',
+      sub:'Chubb Limited (Global HQ Zurich, Switzerland · US Operational HQ Warren, NJ)',
+      desc:'Named global Insurance enterprise account in Jeremy’s Informatica Professional Services portfolio.',
+      bullets:[
+        'Delivered enterprise Informatica data-integration architecture and banking/insurance security standards.'
+      ]
+    },
+    {
+      id:'giesecke', name:'Giesecke & Devrient · Munich & Barcelona', cat:'global', label:'GLOBAL CLIENT HQ · GERMANY & SPAIN',
+      sub:'Giesecke+Devrient Global HQ (Munich, Germany) & Barcelona, Spain Hub',
+      desc:'Verified European industrial engagement — one stop on a global resume that brought the fight home to Wisconsin.',
+      bullets:[
+        'Deployed Informatica Developer Platform leveraging REST/SOAP, Virtual Machines, GitHub, and Docker.',
+        'Delivered modern containerized & API-driven engineering across Munich and Barcelona teams.'
+      ]
+    },
+    {
+      id:'uk-india', name:'UK & India Ops · Watford / London / India', cat:'global', label:'GLOBAL OPERATIONS · UK & INDIA',
+      sub:'Smith & Nephew Global HQ (Watford, UK) · MF Global Ops (UK & India)',
+      desc:'Worldwide platform standards, releases, and Disaster Recovery across Europe and Asia.',
+      bullets:[
+        'MF Global: Owned worldwide Grid/HA + DR standards across 20+ nodes spanning India, UK, New York, and Chicago.',
+        'Smith & Nephew: Global med-tech HQ in Watford, UK paired with FDA-validated US platform deployment.'
+      ]
+    }
+  ];
+
+  const radarPins = document.getElementById('radarPins');
+  const chipTray = document.getElementById('chipTray');
+  const inspHeader = document.getElementById('inspHeader');
+  const inspTag = document.getElementById('inspTag');
+  const inspBadge = document.getElementById('inspBadge');
+  const inspTitle = document.getElementById('inspTitle');
+  const inspSub = document.getElementById('inspSub');
+  const inspDesc = document.getElementById('inspDesc');
+  const inspBullets = document.getElementById('inspBullets');
+
+  let activeStopId = 'new-auburn';
+  let activeFilter = 'all';
+
+  // 12 cleanly spaced regional HQ beacons — zero label overlap at 1920x1080 and 390x844
+  const beacons = [
+    { id:'b-bay', label:'BAY (3)', cat:'client', x:10, y:44, target:'informatica', members:['informatica','seagate','uc-oakland'] },
+    { id:'b-socal', label:'LA', cat:'client', x:9, y:62, target:'farmers', members:['farmers'] },
+    { id:'b-boise', label:'BOISE', cat:'client', x:16, y:28, target:'micron', members:['micron'] },
+    { id:'b-wimn', label:'WI/MN (9)', cat:'base', x:32, y:16, target:'new-auburn', members:['new-auburn','eau-claire','st-croix','milwaukee','minneapolis','cargill','ameriprise','kohls','west-bend'] },
+    { id:'b-kstx', label:'KS/TX (2)', cat:'client', x:19, y:75, target:'toyota', members:['toyota','ivy-funds'] },
+    { id:'b-gl', label:'IL/MI/OH (5)', cat:'client', x:31, y:43, target:'dawn-foods', members:['chicago','ace-hardware','state-farm','dawn-foods','ohio-state'] },
+    { id:'b-south', label:'MEM/ATL (2)', cat:'client', x:41, y:68, target:'mercedes-benz', members:['smith-nephew','mercedes-benz'] },
+    { id:'b-fl', label:'FL/LATAM', cat:'base', x:36, y:87, target:'wpb', members:['wpb'] },
+    { id:'b-dcpa', label:'VA/PA (3)', cat:'client', x:53, y:53, target:'navy-federal', members:['navy-federal','vw-america','fed-philly'] },
+    { id:'b-nybos', label:'NY/BOS (3)', cat:'client', x:50, y:28, target:'nyc-wallstreet', members:['nyc-wallstreet','pepsico','harvard'] },
+    { id:'b-eu', label:'EU/UK/CH (3)', cat:'global', x:76, y:36, target:'giesecke', members:['giesecke','chubb','uk-india'] },
+    { id:'b-india', label:'INDIA', cat:'global', x:87, y:62, target:'uk-india', members:['uk-india'] }
+  ];
+
+  beacons.forEach(b => {
+    const pin = document.createElement('button');
+    pin.type = 'button';
+    pin.className = `pin-btn ${b.cat}`;
+    pin.style.left = b.x + '%';
+    pin.style.top = b.y + '%';
+    pin.dataset.beacon = b.id;
+    pin.dataset.members = b.members.join(',');
+    pin.textContent = b.label;
+    pin.addEventListener('click', () => {
+      // Cycle through visible members if clicking the already-active hub
+      const eligible = b.members.filter(id => {
+        const s = stops.find(x => x.id === id);
+        return s && (activeFilter === 'all' || s.cat === activeFilter);
+      });
+      if(!eligible.length) return;
+      const curIdx = eligible.indexOf(activeStopId);
+      const nextId = curIdx >= 0 ? eligible[(curIdx + 1) % eligible.length] : (eligible.includes(b.target) ? b.target : eligible[0]);
+      selectStop(nextId);
+    });
+    radarPins.appendChild(pin);
+  });
+
+  stops.forEach(st => {
+    const chip = document.createElement('button');
+    chip.type = 'button';
+    chip.className = `stop-chip ${st.cat}`;
+    chip.dataset.id = st.id;
+    chip.dataset.cat = st.cat;
+    chip.textContent = st.name;
+    chip.addEventListener('click', () => selectStop(st.id));
+    chipTray.appendChild(chip);
+  });
+
+  function selectStop(id){
+    const st = stops.find(s => s.id === id) || stops[0];
+    activeStopId = st.id;
+    radarPins.querySelectorAll('.pin-btn').forEach(p => {
+      const mem = (p.dataset.members || '').split(',');
+      p.classList.toggle('active', mem.includes(st.id));
+    });
+    chipTray.querySelectorAll('.stop-chip').forEach(c => {
+      const isAct = c.dataset.id === st.id;
+      c.classList.toggle('active', isAct);
+      if(isAct) c.scrollIntoView({ block:'nearest', inline:'nearest' });
+    });
+    inspHeader.textContent = st.name.toUpperCase();
+    inspTag.textContent = st.cat === 'base' ? 'BASE' : st.cat === 'global' ? 'GLOBAL HQ' : 'CLIENT HQ';
+    inspBadge.textContent = st.label;
+    inspBadge.className = 'inspector-badge ' + (st.cat === 'client' ? 'client' : st.cat === 'global' ? 'global' : '');
+    inspTitle.textContent = st.name;
+    inspSub.textContent = st.sub;
+    inspDesc.textContent = st.desc;
+    inspBullets.innerHTML = st.bullets.map(b => `<li>${b}</li>`).join('');
+  }
+
+  document.getElementById('mapFilters').addEventListener('click', (e) => {
+    const btn = e.target.closest('.filter-btn');
+    if(!btn) return;
+    activeFilter = btn.dataset.filter;
+    document.querySelectorAll('#mapFilters .filter-btn').forEach(b => b.classList.toggle('active', b === btn));
+    radarPins.querySelectorAll('.pin-btn').forEach(p => {
+      const mem = (p.dataset.members || '').split(',');
+      const hasMatch = activeFilter === 'all' || mem.some(id => {
+        const s = stops.find(x => x.id === id);
+        return s && s.cat === activeFilter;
+      });
+      p.classList.toggle('dim', !hasMatch);
+    });
+    chipTray.querySelectorAll('.stop-chip').forEach(c => {
+      c.classList.toggle('hidden', activeFilter !== 'all' && c.dataset.cat !== activeFilter);
+    });
+    const visible = stops.find(s => activeFilter === 'all' || s.cat === activeFilter);
+    if(visible && activeFilter !== 'all' && stops.find(s => s.id === activeStopId).cat !== activeFilter){
+      selectStop(visible.id);
+    }
+  });
+  selectStop('new-auburn');
+
+  // Slide 7: Interactive Lightweight vs Heavyweight spotlight
+  const vsLight = document.getElementById('vsLight');
+  const vsHeavy = document.getElementById('vsHeavy');
+  document.getElementById('vsControls').addEventListener('click', (e) => {
+    const btn = e.target.closest('.filter-btn');
+    if(!btn) return;
+    document.querySelectorAll('#vsControls .filter-btn').forEach(b => b.classList.toggle('active', b === btn));
+    const mode = btn.dataset.vs;
+    vsLight.classList.toggle('dimmed', mode === 'heavy');
+    vsHeavy.classList.toggle('dimmed', mode === 'light');
+  });
+})();
+</script>
+</body>
+</html>
